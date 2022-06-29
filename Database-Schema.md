@@ -21,6 +21,7 @@ Associations:
 |--------------|----------|-----------------------|
 | `id`         | integer  | not null, primary key |
 | `name`       | string   | not null              |
+| `description`| text     | not null              |
 | `price`      | float    | not null              |
 | `created_at` | datetime | not null              |
 | `updated_at` | datetime | not null              |
@@ -35,8 +36,7 @@ Associations:
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `author_id`   | integer   | not null, indexed, foreign key |
-| `product_id`  | integer   | not null, indexed, foreign key |
-| `description` | string    | not null                       |
+| `product_id`  | integer   | not null, indexed, foreign key | 
 | `rating`      | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
@@ -52,8 +52,8 @@ Associations:
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `author_id`   | integer   | not null, indexed, foreign key |
-| `product_id`     | integer   | not null, indexed, foreign key |
-| `description` | string    |                      |
+| `product_id`  | integer   | not null, indexed, foreign key |
+| `description` | text      |                                |
 | `rating`      | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
