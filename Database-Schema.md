@@ -13,10 +13,10 @@
 
 Associations:
 * `has_many reviews`
-* `has_many cart_items through cart`
+* `has_many cart_products through cart`
 * `has_one cart`
 
-## `items` 
+## `products` 
 | column name  | data type| constraint            |
 |--------------|----------|-----------------------|
 | `id`         | integer  | not null, primary key |
@@ -35,7 +35,7 @@ Associations:
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `author_id`   | integer   | not null, indexed, foreign key |
-| `item_id`     | integer   | not null, indexed, foreign key |
+| `product_id`  | integer   | not null, indexed, foreign key |
 | `description` | string    | not null                       |
 | `rating`      | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
@@ -43,8 +43,8 @@ Associations:
 
 Associations:
 * `user_id` refers to `users`
-* `cart_item_id` refers to `items`
-* `has_many cart_items`
+* `product_id` refers to `product`
+* `has_many cart_products`
 * `belongs_to user`
 
 ### `reviews`
@@ -52,7 +52,7 @@ Associations:
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `author_id`   | integer   | not null, indexed, foreign key |
-| `item_id`     | integer   | not null, indexed, foreign key |
+| `product_id`     | integer   | not null, indexed, foreign key |
 | `description` | string    |                      |
 | `rating`      | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
@@ -60,6 +60,6 @@ Associations:
 
 Associations:
 * `author_id` refers to `users`
-* `item_id` refers to `items`
-* `belongs_to items`
+* `product_id` refers to `products`
+* `belongs_to products`
 * `belongs_to user`
