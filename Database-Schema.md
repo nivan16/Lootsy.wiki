@@ -21,6 +21,7 @@ Associations:
 |--------------|----------|-----------------------|
 | `id`         | integer  | not null, primary key |
 | `name`       | string   | not null              |
+| `category`   | string   | not null              |
 | `description`| text     | not null              |
 | `price`      | float    | not null              |
 | `created_at` | datetime | not null              |
