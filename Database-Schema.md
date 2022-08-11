@@ -36,14 +36,13 @@ Associations:
 | column name   | data type | constraint                     |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `author_id`   | integer   | not null, indexed, foreign key |
+| `owner_id`    | integer   | not null, indexed, foreign key |
 | `product_id`  | integer   | not null, indexed, foreign key | 
-| `rating`      | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
 Associations:
-* `user_id` refers to `users`
+* `owner_id` refers to `users`
 * `product_id` refers to `product`
 * `has_many cart_products`
 * `belongs_to user`
