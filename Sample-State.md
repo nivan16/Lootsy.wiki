@@ -5,7 +5,8 @@
 		users: {
 			1: {
 				id: 1,
-				email: 'visitingstar@gmail.com'
+				email: 'visitingstar@gmail.com',
+                                username: 'gueststar'
 			}
                         2: {
 				id: 2,
@@ -13,24 +14,24 @@
 				username: 'Jumper Jack'
 			}
 		},
-		items: {
-			1: {
+		products: {
+			50: {
 				id: 1,
 				name: "Requiem Arrow",
 				price: "$40",
 				imageUrl: ""
 			}
-                        2: {
+                        51: {
 				id: 2,
 				name: "Stand Disc",
 				price: "$200",
 				imageUrl: ""
 			}
 		},
-                carts: {
-			1: {
-				id: 1,
-				itemIds: [1,2],
+                cart: {
+			50: {
+				id: 30,
+				productId: 50,
 				ownerId: 1
 			}
                 }		
@@ -42,7 +43,9 @@
 		modalOpen: false
 	},
 	errors: {
-		login: ["Invalid Credentials"]
+		session: [],
+                products: [],
+                cart: []
 	}
 }
 ```
